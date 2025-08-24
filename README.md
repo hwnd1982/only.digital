@@ -33,7 +33,7 @@
 
 ### 1. Клонировать репозиторий
 ```bash
-git clone https://github.com/<your-username>/timeline-app.git
+git clone https://github.com/hwnd1982/only.digital.git
 cd timeline-app
 ```
 
@@ -59,3 +59,7 @@ npm run build
 # или
 yarn build
 ```
+
+## Деплой
+
+Проект развернут на Vercel: https://only-digital-nine.vercel.app/
