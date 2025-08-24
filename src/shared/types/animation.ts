@@ -1,0 +1,1 @@
+export type AnimationDeps = ReadonlyArray<unknown>;
